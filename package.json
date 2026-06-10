@@ -1,0 +1,12 @@
+{
+  "name": "aws-cicd-app",
+  "version": "1.0.0",
+  "description": "CI/CD Pipeline with AWS Native Services",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
